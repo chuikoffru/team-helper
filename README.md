@@ -1,4 +1,8 @@
+
+
 # React + TypeScript + Vite
+
+This project is a Telegram Mini App using `@tma.js/sdk` and `@tma.js/sdk-react`.
 
 This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
 
